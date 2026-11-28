@@ -3,6 +3,7 @@
     "@repo/typescript-config/nextjs.json"
   ],
   "compilerOptions": {
+    "noEmit": true,
     "baseUrl": ".",
     "paths": {
       "@/*": ["./*"],
